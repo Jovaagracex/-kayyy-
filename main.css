@@ -1,0 +1,75 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background: #0f0f0f;
+    color: #eaeaea;
+    min-height: 100vh;
+}
+
+main {
+    max-width: 600px;
+    margin: auto;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-weight: 300;
+    line-height: 1.7;
+    opacity: 0.85;
+    margin-bottom: 40px;
+}
+
+.btn {
+    text-decoration: none;
+    color: #0f0f0f;
+    background: #eaeaea;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: 500;
+}
+
+.content h2 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+}
+
+.content p {
+    line-height: 1.8;
+    font-weight: 300;
+    margin-bottom: 25px;
+}
+
+.question {
+    margin-top: 40px;
+    font-weight: 500;
+}
+
+.actions {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+button {
+    padding: 12px 24px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+button:first-child {
+    background: #eaeaea;
+    color: #0f0f0f;
+}
+
+button.secondary {
+    background: transparent;
+    border: 1px solid #555;
+    color: #aaa;
+}
